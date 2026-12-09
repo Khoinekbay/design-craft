@@ -1,6 +1,6 @@
 # Clip bổ sung A04 · “21 repo làm UX/UI miễn phí”
 
-**Nguồn:** video An chỉ trong Downloads, tên bắt đầu 1796657088844. SHA-256: A98E0D6B7B3DB9BC5BAD105B1BD0ACACBDED830B6FB1CDBCC061EB45D55C163B. Chưa xác minh URL bài đăng gốc. File 02:13.78, hiển thị dọc 480 × 848 sau xoay metadata; có track AAC. Không nhúng lại video vào gói skill.
+Nguồn: clip tham khảo A04. Ghi chú dưới đây dựa trên hình và chữ xuất hiện trong clip; các công cụ và tuyên bố trong clip cần được kiểm chứng độc lập.
 
 | Mốc | Thấy trên hình | Cách dùng |
 | --- | --- | --- |
