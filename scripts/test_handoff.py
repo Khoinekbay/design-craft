@@ -39,6 +39,22 @@ class Ledger(unittest.TestCase):
         (root / "escape.pdf").symlink_to(self.root / "poster.pdf")
         row = dict(self.row(), path="escape.pdf")
         self.assertIn("escapes", verify({"outputs":[row]}, root)[0])
+    def test_expected_outputs_not_silently_omitted(self):
+        doc = {"outputs": [self.row()]}
+        self.assertIn("caption.png: missing from handoff ledger", verify(doc, self.root, ["poster.pdf", "caption.png"]))
+    def test_pending_is_accounted_for_not_ready(self):
+        pending = dict(self.row(), path="caption.png", status="pending", reason="No export", claims=[])
+        doc = {"outputs": [self.row(),pending]}
+        self.assertEqual([], verify(doc, self.root, ["poster.pdf", "caption.png"]))
+        self.assertIn("caption.png: required output is not ready", verify(doc, self.root, ["poster.pdf","caption.png"], True))
+    def test_expected_invalid_and_duplicate_paths(self):
+        doc = {"outputs": [self.row()]}
+        for bad in ([], {}, ["../poster.pdf"], ["poster.pdf","poster.pdf"], ["C:/poster.pdf"]):
+            self.assertTrue(verify(doc, self.root, bad), bad)
+    def test_require_ready_needs_baseline(self):
+        self.assertTrue(verify({"outputs":[self.row()]}, self.root, require_ready=True))
+    def test_expected_ready_complete(self):
+        self.assertEqual([], verify({"outputs":[self.row()]}, self.root, ["poster.pdf"], True))
     def test_malformed(self):
         self.assertTrue(verify(None,self.root))
         self.assertTrue(self.check(dict(self.row(), claims=[{"kind":[]}])))

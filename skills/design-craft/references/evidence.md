@@ -27,3 +27,14 @@ The observations below come from previously reviewed examples. Local sheets and 
 - [Nghiên cứu Garner–Alley về slide giải thích](https://www.writing.engr.psu.edu/ae_comprehension.pdf) là bằng chứng cho thử một câu kết luận có hình hỗ trợ khi giảng ý kỹ thuật, không phải quy tắc cho bìa, quiz hay tài liệu tham khảo. Bản Singapore đối chứng tự dựng giữ cùng copy/ảnh trên 7 slide và kiểm PDF 16:9; chưa thử người xem hay chấm cả deck.
 - [GOV.UK Error summary](https://design-system.service.gov.uk/components/error-summary/) và [thảo luận trải nghiệm #6252](https://github.com/alphagov/govuk-design-system/discussions/6252) gợi kiểm cả đường tới lỗi và việc thông báo lặp. Mẫu ARCH OS kiểm Tab/Enter sau lỗi lưu và vùng rỗng ở hai viewport; đây là mô phỏng, không phải site thật.
 
+
+## Trùng mẫu không phải trùng file
+
+Mở mục này khi nhiều clip, link hoặc bài viết được dùng để chứng minh cùng một quyết định. Ghi ba lớp riêng: **nguồn** (URL/ID và mốc), **mẫu thiết kế** (cùng site, dự án, mockup hay tài sản gốc) và **mức chứng cứ** (frame trình diễn, bản render độc lập, đo hay thử người dùng).
+
+- So hình chính, câu headline/copy, trật tự khối và nhãn dự án. Nếu nhiều dấu hiệu khớp, gộp về một họ mẫu. Khác ID/SHA, khung quay, thứ tự montage, hoặc khổ trình diễn không làm họ đó độc lập. Cùng chủ đề hoặc cùng họ màu thì chưa đủ để gộp.
+- Giữ tất cả link/mốc truy vết, chọn một mốc rõ nhất làm chính. Mốc khác chỉ bổ sung cho **câu hỏi nó làm rõ hơn**; chẳng hạn ảnh cận cho đọc chữ, khung hẹp cho thấy cách dàn ảnh. Không lấy khung hẹp quay lại làm bằng chứng website chạy responsive thật.
+- Nếu chỉ giống asset và chưa biết có cùng site, ghi “nghi cùng họ”; không đếm là mẫu độc lập cho chính asset đó, nhưng vẫn ghi khác biệt bố cục quan sát được. Hai site khác nhau cũng không tự thành A/B; cần khóa brief và các biến khác nếu muốn quy nguyên nhân.
+
+**Đối chiếu đã rà hình:** [clip dựng cà phê 00:10](https://www.tiktok.com/@hoanganh_thrive/video/7442646304112577810), [montage 00:06](https://www.tiktok.com/@hoanganh_thrive/video/7423752450265337096) và [khung laptop 00:30](https://www.tiktok.com/@hoanganh_thrive/video/7423389960637582599) dùng lại ly, headline và dải xanh chữ dọc. Đếm một họ hero cho nhận xét về màu/chữ; ba nguồn vẫn hữu ích cho ba góc nhìn. [Mẫu ngọc trai 00:47](https://www.tiktok.com/@hoanganh_thrive/video/7602495522116488455) và [montage 00:08](https://www.tiktok.com/@hoanganh_thrive/video/7674879437418007815) dùng cùng ảnh nhẫn và câu mở ở hai khung trình diễn; không đếm hai chứng cứ độc lập cho ảnh nhẫn. Không tái dùng logo hoặc ảnh nguồn.
+

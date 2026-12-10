@@ -1,4 +1,4 @@
-# Design Craft 2.5
+# Design Craft 2.6
 
 **Bắt đầu:** mở [SKILL.md](skills/design-craft/SKILL.md) để dùng tư duy chung. Chỉ tra [bản đồ theo việc](skills/design-craft/MAP.md) nếu cần chuyên môn sâu hơn. Không đọc hết 12 nhóm, không nạp kho nguồn làm mặc định.
 
@@ -20,3 +20,7 @@
 Bản 2.5 sửa cách tra tài liệu, kiểm từng đầu ra, xử lý thiếu module và phân biệt bằng chứng với quyền. Xem [kiểm hồi quy](TESTS.md) và [kiểm hồ sơ bàn giao](HANDOFF.md).
 
 **Bản công khai:** hướng dẫn và mã kiểm tra, không gồm video gốc, ảnh mẫu nội bộ, nhật ký dự án hay tài nguyên bên thứ ba để tải lại. Các liên kết nguồn là tài liệu tham khảo, không hàm ý quyền tái sử dụng.
+
+## Bản 2.6
+
+Bản 2.6 giữ nền nội dung công khai, bổ sung đường vào ngắn, kiểm đối chiếu nhiều đầu ra và thẻ màu nhấn/gom cụm/gộp mẫu trùng. Không gói media nội bộ. Đã kiểm bốn ca hành vi trên Codex Windows; các host khác đã kiểm dựng gói, chưa chạy đối chứng hành vi. Xem [kết quả kiểm](TESTS.md#kết-quả-kiểm-bản-26).

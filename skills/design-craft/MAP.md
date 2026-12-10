@@ -35,6 +35,7 @@ UI tĩnh không có nhóm riêng: mở [định hướng thị giác](references
 
 - **Cần nghiệm thu/chấm:** [Điều kiện chấp nhận](references/acceptance.md), [quy trình kiểm](references/evaluation.md) và [tiêu chí rà phần nhìn](references/review-rubric.md).
 
+- **Cần chọn điểm nhấn, gom cụm hoặc đối chiếu một yếu tố:** [Màu nhấn và cụm thông tin](references/visual-emphasis.md). Chỉ mở hàng liên quan.
 - **Chưa chốt chỉ đạo hình hoặc sợ rập khuôn:** [Định hướng thị giác và anti-slop](references/art-direction.md).
 - **Chưa biết công cụ nào đáp đúng đầu ra:** [Chọn và kiểm công cụ](references/tool-routing.md).
 - **Cần bằng chứng nguồn:** [Sổ nguồn](references/source-register.md) để tìm đúng bài/video; [thẻ mốc và quan sát](references/evidence.md) để kiểm chi tiết. Chỉ mở ảnh/mốc phục vụ quyết định; nguồn chưa mở không phải chứng cứ.

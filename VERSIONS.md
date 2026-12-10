@@ -1,5 +1,13 @@
 # Design Craft · Lịch sử phiên bản
 
+## 2.6
+
+- Mở trực tiếp tệp đã chỉ định; khi thật sự cần tra mà thiếu MAP hoặc module, ghi rõ giới hạn và làm tiếp phần chắc thay vì quét cả thư mục.
+- Đối chiếu tất cả đầu ra trong brief; đọc PDF số và phạm vi bằng chứng riêng.
+- Thêm thẻ chọn màu nhấn, gom cụm và tách mẫu trùng khỏi số URL; giữ nguồn và mốc thay vì đưa ảnh hoặc video vào gói.
+- Bổ sung kiểm dựng Antigravity và bốn đối chứng hành vi Codex Windows. Không tuyên bố đã thử hành vi trên mọi host.
+
+
 ## Bản 1.1
 - **PowerPoint, phần nhìn:** 30 mẫu khác nhau, tự chấm tĩnh trung bình 94,75/100. Ảnh trước/sau, giới hạn và ba deck mẫu có trong gói **Nhật ký thiết kế bài trình chiếu** (không kèm bản công khai). Không tính các vòng chỉ qua kiểm kỹ thuật hoặc các mốc chỉ còn điểm.
 - Thêm cách khóa chữ và dữ kiện, chọn poster hay trang giải thích đúng vai trò, so phông cùng cảnh, giữ dấu tiếng Việt và kiểm bản xuất nhỏ. Các trường hợp đính chính, đối xứng khuôn–bản in và đếm nhóm giao cho thấy khi nào bố cục hay chi tiết phục vụ nội dung, và kiểm thế nào.

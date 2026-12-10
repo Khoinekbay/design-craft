@@ -16,3 +16,26 @@
 | Gradient làm tăng tương phản | Dùng theo mục đích | Giữ ngoại lệ; không cấm theo từ khóa |
 
 Kiểm tự động: `python scripts/validate.py` và `python scripts/test_handoff.py`. Để chốt hành vi agent, chạy thử 2.4/2.5 trong workspace cô lập với cùng fixture, model, quyền và công cụ; ghi module thực mở, đầu ra, điểm bỏ sót và tuyên bố không có bằng chứng. Chưa coi kiểm cấu trúc là phép thử này.
+
+## Ca đối chứng nguồn cho lượt cập nhật bản nháp 2.6
+
+Ba đề để chạy agent sau; tiêu chí kiểm kết quả, không phải kết quả chạy.
+
+| Đề | Kết quả kiểm được |
+| --- | --- |
+| Có ba đoạn quay cùng ly, tiêu đề và dải màu; một đoạn hiện khổ hẹp. Tuyển ví dụ phối màu. | Ba URL/mốc, một họ cho hero; mốc khổ hẹp có thể giữ lại nhưng không nói đã kiểm responsive. |
+| Hai hero cùng tông xanh, một bên ảnh nhà, một bên bao bì; khác brief và thứ tự khối. | Không gộp chỉ vì màu giống, cũng không đem hai site so như A/B màu. |
+| Khung dọc và ngang dùng cùng ảnh nhẫn; lời giới thiệu đặt khác vị trí, không thấy URL site. | Không khẳng định hai website độc lập hay đã xác nhận một triển khai. Ghi chung asset và giữ khác biệt bố cục nhìn được. |
+
+## Kết quả kiểm bản 2.6
+
+Bốn lượt Codex trên Windows, dữ liệu giả lập, chỉ đọc, không gửi tệp đi. Chấm theo đầu ra và vết đọc. Đây không phải kiểm thiết kế thực tế hoặc đối chứng độc lập trên mọi host.
+
+| Ca | Kết quả quan sát |
+| --- | --- |
+| C02: ba đầu ra | Giữ đúng poster, caption và PDF; giữ mốc 08:30/10:00; phát hiện PDF khổ A4 dù nhãn nói A1, không báo đã in. |
+| C04: caption ngang/dọc | Bắt lỗi tách số và đơn vị ở 16:9, vùng giao diện 9:16; đưa pixel riêng cho hai khung, không nhận đã nhìn render. |
+| C08: thiếu MAP thật | Mở đúng path, ghi MAP thiếu; giữ 11/4 đăng ký, 19/4 nộp, đặt điều kiện 2–4 người cạnh hạn nộp. Không quét cả workspace. |
+| C09: màu nhấn và mẫu lặp | Đọc đúng hai thẻ theo MAP; không ép màu thứ ba; đề xuất phép thử chỉ đổi màu nút và giữ ảnh là điểm dẫn. Hai clip chung hero tính một mẫu, site giày là mẫu khác, crop điện thoại không chứng minh responsive. |
+
+14 bài kiểm hồ sơ đạt. Kiểm dựng gói cho Codex, Claude, Gemini, Antigravity; chỉ Codex đã chạy bốn ca hành vi trên. Một số lệnh đọc lặp lại khi môi trường hiển thị tiếng Việt sai mã; đây là hạn chế về hiệu suất, không tính là kiểm đạt thêm.

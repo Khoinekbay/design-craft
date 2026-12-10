@@ -9,6 +9,7 @@ TARGETS = {
     "codex": ("AGENTS.md", ".agents"),
     "claude": ("CLAUDE.md", ".claude"),
     "gemini": ("GEMINI.md", ".gemini"),
+    "antigravity": (None, ".agents"),
 }
 
 def main():
@@ -19,7 +20,9 @@ def main():
     dest = args.output.absolute()
     cfg, native = TARGETS[args.target]
     source = ROOT / "skills" / "design-craft"
-    required = (source / "SKILL.md", ROOT / cfg, ROOT / "handbook" / "CORE.md")
+    required = (source / "SKILL.md", ROOT / "handbook" / "CORE.md")
+    if cfg:
+        required += (ROOT / cfg,)
     if not all(p.is_file() for p in required):
         return parser.error("incomplete source package")
     if dest.exists() or dest.is_symlink():
@@ -30,7 +33,8 @@ def main():
         return parser.error("output must be outside the source package")
     # Start only after all preflights. Partial output is kept for inspection on I/O failure.
     dest.mkdir(exist_ok=False)
-    shutil.copy2(ROOT / cfg, dest / cfg)
+    if cfg:
+        shutil.copy2(ROOT / cfg, dest / cfg)
     shutil.copytree(ROOT / "handbook", dest / "handbook")
     shutil.copytree(source, dest / "skills" / "design-craft")
     shutil.copytree(source, dest / native / "skills" / "design-craft")

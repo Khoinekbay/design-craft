@@ -81,13 +81,16 @@ def main():
     print("canonical Markdown files and resolving links:", check_links(ROOT))
     dg = digest_tree(SKILL)
     with tempfile.TemporaryDirectory(prefix="design-craft-check-") as temp:
-        for target, name, native in [("codex",ENTRY[0],".agents"),("claude",ENTRY[1],".claude"),("gemini",ENTRY[2],".gemini")]:
+        for target, name, native in [("codex",ENTRY[0],".agents"),("claude",ENTRY[1],".claude"),("gemini",ENTRY[2],".gemini"),("antigravity",None,".agents")]:
             dest = Path(temp) / target
             cmd = [sys.executable,str(ROOT/"scripts"/"stage.py"),target,str(dest)]
             subprocess.run(cmd,check=True,capture_output=True,text=True)
             staged = dest / native / "skills" / "design-craft"
             assert digest_tree(staged) == digest_tree(dest/"skills"/"design-craft") == dg
-            assert (dest/name).is_file()
+            if name:
+                assert (dest/name).is_file()
+            else:
+                assert not any((dest / adapter).exists() for adapter in ENTRY), "Antigravity workspace is skill-only"
             before = digest_tree(dest)
             bad = subprocess.run(cmd,capture_output=True)
             assert bad.returncode != 0 and digest_tree(dest) == before
